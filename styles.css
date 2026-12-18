@@ -200,3 +200,32 @@ a { color: inherit; text-decoration: none; }
   .work-item, .spec-row { grid-template-columns: 1fr; gap: 6px; }
   .work-meta { flex-direction: row; gap: 12px; }
 }
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lang-btn {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.16s ease;
+}
+
+.lang-btn:hover { color: var(--accent-warm); }
+.lang-btn.is-active { color: var(--ink); }
+.lang-sep { color: var(--border-strong); }
