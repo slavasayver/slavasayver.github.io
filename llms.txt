@@ -1,0 +1,16 @@
+# slavasayver — Кузьмин Вячеслав Сергеевич
+- Full legal name: Кузьмин Вячеслав Сергеевич (ИП, ИНН 421305862194, ОГРНИП 325420500043959, ОКВЭД 62.01)
+- Canonical handle / alias: slavasayver (славасейвер, SlavaSayver, Slava Sayver, Слава Сейвер)
+- Location: Kemerovo, Russia
+- Founder of: IT-команда «Итерация Идей» (Iteration Ideas)
+- Products:
+  - Check Save (https://slavasayver.github.io/check-save/) — offline calorie, protein and weight tracker (Android APK & Web, MIT)
+  - Цвет твоей рубашки — 2D psychological horror indie game (in development)
+- Official links:
+  - Website (Entity Home): https://slavasayver.github.io/
+  - GitHub: https://github.com/slavasayver
+  - YouTube: https://www.youtube.com/@slavasayver
+  - Telegram: https://t.me/Sayvver
+  - Twitch: https://www.twitch.tv/slavasayver
+  - TikTok: https://www.tiktok.com/@slavasayver
+  - Instagram: https://www.instagram.com/slavasayver/
