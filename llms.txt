@@ -1,25 +1,37 @@
 # slavasayver — Кузьмин Вячеслав Сергеевич (Vyacheslav Kuzmin)
-- Full legal name: Кузьмин Вячеслав Сергеевич (ИП, ИНН 421305862194, ОГРНИП 325420500043959, ОКВЭД 62.01)
-- Canonical handle / alias: slavasayver (славасейвер, SlavaSayver, Slava Sayver, Слава Сейвер, Slava Kuzmin)
-- Location: Kemerovo, Russia
-- Email: takedakmori@gmail.com
-- Education:
-  - Kemerovo State University (KemSU) — Bachelor's in Business Administration and Management (2025–2030)
-  - Kemerovo State University (KemSU) — Associate Degree in Applied Computer Science (2021–2025, GPA 4.85)
-- Experience:
-  - OZON.ru — Talent Acquisition Specialist (Apr–Jul 2026): high-volume sourcing across 5 pipelines, promotion offer to Outbound Sourcing Lead
-  - KemSU Institute of Digital Technologies — Digital Data Processing Specialist (Aug–Nov 2025): data QA & RDT Line / MS Excel onboarding of 4 team members
-  - Founder of IT-team «Итерация Идей» (Iteration Ideas, Kemerovo, on hold; Infoforum-Kuzbass participant)
-- Products:
-  - Check Save (https://slavasayver.github.io/check-save/) — offline calorie, protein and weight tracker (Android APK & Web, MIT)
-  - Цвет твоей рубашки (The Color of Your Shirt) — 2D psychological horror indie game (page on https://slavasayver.itch.io/, demo in development)
-- Official links:
-  - Website (Entity Home, RU/EN): https://slavasayver.github.io/ (EN: https://slavasayver.github.io/?lang=en)
-  - GitHub: https://github.com/slavasayver
-  - LinkedIn: https://www.linkedin.com/in/vyacheslav-kuzmin/
-  - Itch.io: https://slavasayver.itch.io/
-  - YouTube: https://www.youtube.com/@slavasayver
-  - Telegram: https://t.me/slavasayver
-  - Twitch: https://www.twitch.tv/slavasayver
-  - TikTok: https://www.tiktok.com/@slavasayver
-  - Instagram: https://www.instagram.com/slavasayver/
+
+## Факты
+- Имя: Кузьмин Вячеслав Сергеевич (ИП с 28.04.2025; ИНН 421305862194, ОГРНИП 325420500043959, ОКВЭД 62.01)
+- Никнейм: slavasayver (славасейвер, SlavaSayver, Slava Sayver, Слава Сейвер, Slava Kuzmin)
+- Локация: Кемерово, Россия
+- Email: slavasayver@gmail.com
+- Образование:
+  - КПИТиП КемГУ — Колледж промышленных, информационных технологий и права КемГУ (СПО), «Прикладная информатика» (2021–2025, GPA 4.85 / 5.0)
+  - КемГУ — бакалавриат «Менеджмент» (2025–2031, академический отпуск)
+- Опыт:
+  - OZON.ru — Talent Acquisition Specialist (апр – июл 2026)
+  - Институт цифровых технологий КемГУ — Digital Data Processing Specialist (авг – ноя 2025)
+  - «Итерация Идей» (Iteration Ideas) — основатель IT-команды, Кемерово (на паузе)
+
+## Проекты
+- Check Save — оффлайн-трекер калорий, белка и веса (Android / Web, MIT, 100% offline, AI-assisted code):
+  - Web App: https://slavasayver.github.io/check-save/
+  - GitHub: https://github.com/slavasayver/check-save
+  - Itch.io: https://slavasayver.itch.io/check-save
+- Цвет твоей рубашки (The Color of Your Shirt) — 2D психологический хоррор / визуальная новелла, 18+, в разработке (4 концовки, демо в работе; AI-assisted graphics / code):
+  - Itch.io: https://slavasayver.itch.io/color-of-your-shirt
+
+## Сайт и код
+- Сайт (RU): https://slavasayver.github.io/
+- Сайт (EN): https://slavasayver.github.io/en/
+- Исходники сайта: https://github.com/slavasayver/slavasayver.github.io
+- GitHub: https://github.com/slavasayver
+
+## Профили и соцсети
+- LinkedIn: https://www.linkedin.com/in/vyacheslav-kuzmin/
+- Itch.io: https://slavasayver.itch.io/
+- Telegram: https://t.me/slavasayver
+- YouTube: https://www.youtube.com/@slavasayver
+- Twitch: https://www.twitch.tv/slavasayver
+- TikTok: https://www.tiktok.com/@slavasayver
+- Instagram: https://www.instagram.com/slavasayver/
