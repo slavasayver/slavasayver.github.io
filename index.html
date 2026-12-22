@@ -160,7 +160,7 @@
         "alternateName": "Check Save Russian Nutrition Benchmark",
         "description": "Open Russian nutrition knowledge base (1,210 foods & dishes), household unit conversions (1,370 rows), and template-disjoint NL food-logging evaluation benchmark (803 cases, 69 contrast pairs, 79 must_abstain) with MLCommons Croissant 1.0 metadata.",
         "url": "https://huggingface.co/datasets/slavasayver/checksave-ru-nutrition-bench",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "inLanguage": [
           "ru",
           "en"
@@ -307,7 +307,7 @@
         <ul class="work-list">
           <li class="work-item">
             <div class="work-meta mono">
-              <span>v1.0.1 · 2026</span>
+              <span>v1.1.0 · 2026</span>
               <span>Croissant 1.0 · MIT</span>
             </div>
             <div class="work-body">
@@ -320,7 +320,7 @@
                 </div>
               </div>
               <p data-i18n="ds_bench_desc">
-                Открытый русскоязычный датасет и бенчмарк для проверки извлечения КБЖУ и устойчивости LLM к галлюцинациям. 3 сабсета (3 383 строки): foods_kb (1 210 продуктов, Атуотер и ТР ТС 022/2011), household_units (1 370 бытовых мер и порций) и nl_food_log_eval (803 кейса: validation 231 / test 572, 14 категорий, 69 контрастных пар, template-disjoint сплит, 79 must_abstain). Воспроизводимые non-LLM бейзлайны B0/B1/B2 (B2_tfidf_kb: 64.84% E2E, 26.96% WAPE, 56.67% галлюцинаций на must_abstain); прогон реальных LLM запланирован на v1.1.0.
+                Открытый русскоязычный датасет и бенчмарк для проверки извлечения КБЖУ и устойчивости LLM к галлюцинациям. 3 сабсета (3 383 строки): foods_kb (1 210 продуктов, Атуотер и ТР ТС 022/2011), household_units (1 370 бытовых мер и порций) и nl_food_log_eval (803 кейса: validation 231 / test 572, 14 категорий, 69 контрастных пар, template-disjoint сплит, 79 must_abstain). Воспроизводимые non-LLM бейзлайны B0/B1/B2 (B2_tfidf_kb: 64.84% E2E, 26.96% WAPE, 56.67% галлюцинаций на must_abstain) и первый реальный прогон qwen2.5:7b (Ollama Q4, n=572): 95.02% Item Macro-F1, 50.0% E2E, 70.0% галлюцинаций в RAG против 11.67% в closed-book.
               </p>
             </div>
           </li>
@@ -501,7 +501,7 @@
           proj_cs_title: "Check Save (Чек Сейв)",
           proj_cs_desc: "100% оффлайн-трекер калорий, белка и 7-дневного тренда веса без подписок, рекламы, серверов и разрешения INTERNET в Android-манифесте. База из 1 210 продуктов и блюд (933 точных + 277 блюд, 515 с бытовыми мерами), формула Миффлина–Сан-Жеора, локальные фото «До / После», APK ~1 МБ на Capacitor 9, 46 unit/audit и 14 Playwright E2E тестов, SLSA provenance.",
           sec_datasets: "Датасеты и бенчмарки",
-          ds_bench_desc: "Открытый русскоязычный датасет и бенчмарк для проверки извлечения КБЖУ и устойчивости LLM к галлюцинациям. 3 сабсета (3 383 строки): foods_kb (1 210 продуктов, Атуотер и ТР ТС 022/2011), household_units (1 370 бытовых мер и порций) и nl_food_log_eval (803 кейса: validation 231 / test 572, 14 категорий, 69 контрастных пар, template-disjoint сплит, 79 must_abstain). Воспроизводимые non-LLM бейзлайны B0/B1/B2 (B2_tfidf_kb: 64.84% E2E, 26.96% WAPE, 56.67% галлюцинаций на must_abstain); прогон реальных LLM запланирован на v1.1.0.",
+          ds_bench_desc: "Открытый русскоязычный датасет и бенчмарк для проверки извлечения КБЖУ и устойчивости LLM к галлюцинациям. 3 сабсета (3 383 строки): foods_kb (1 210 продуктов, Атуотер и ТР ТС 022/2011), household_units (1 370 бытовых мер и порций) и nl_food_log_eval (803 кейса: validation 231 / test 572, 14 категорий, 69 контрастных пар, template-disjoint сплит, 79 must_abstain). Воспроизводимые non-LLM бейзлайны B0/B1/B2 (B2_tfidf_kb: 64.84% E2E, 26.96% WAPE, 56.67% галлюцинаций на must_abstain) и первый реальный прогон qwen2.5:7b (Ollama Q4, n=572): 95.02% Item Macro-F1, 50.0% E2E, 70.0% галлюцинаций в RAG против 11.67% в closed-book.",
           sec_games: "Игровые проекты",
           proj_game_status: "В разработке",
           proj_game_title: "Цвет твоей рубашки",
@@ -544,7 +544,7 @@
           proj_cs_title: "Check Save",
           proj_cs_desc: "100% offline calorie, protein, and 7-day weight trend tracker with no subscriptions, ads, servers, or Android INTERNET permission. 1,210 foods and dishes (933 exact + 277 dishes, 515 with household units), Mifflin–St Jeor formula, local Before / After photos, ~1 MB Capacitor 9 APK, 46 unit/audit + 14 Playwright E2E tests, and SLSA provenance.",
           sec_datasets: "Datasets & Benchmarks",
-          ds_bench_desc: "Open Russian dataset and benchmark for evaluating nutrition extraction and LLM hallucination resistance. 3 subsets (3,383 rows): foods_kb (1,210 foods, Atwater & TR TS 022/2011 checks), household_units (1,370 conversions), and nl_food_log_eval (803 cases: validation 231 / test 572, 14 categories, 69 contrast pairs, template-disjoint split, 79 must_abstain). Reproducible non-LLM baselines B0/B1/B2 (B2_tfidf_kb: 64.84% E2E, 26.96% WAPE, 56.67% hallucination on must_abstain); real LLM runs planned for v1.1.0.",
+          ds_bench_desc: "Open Russian dataset and benchmark for evaluating nutrition extraction and LLM hallucination resistance. 3 subsets (3,383 rows): foods_kb (1,210 foods, Atwater & TR TS 022/2011 checks), household_units (1,370 conversions), and nl_food_log_eval (803 cases: validation 231 / test 572, 14 categories, 69 contrast pairs, template-disjoint split, 79 must_abstain). Reproducible non-LLM baselines B0/B1/B2 (B2_tfidf_kb: 64.84% E2E, 26.96% WAPE, 56.67% hallucination on must_abstain) and the first real qwen2.5:7b run (Ollama Q4, n=572): 95.02% Item Macro-F1, 50.0% E2E, 70.0% hallucination on must_abstain with RAG vs 11.67% closed-book.",
           sec_games: "Game Projects",
           proj_game_status: "In Development",
           proj_game_title: "The Color of Your Shirt",
