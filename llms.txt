@@ -12,7 +12,7 @@
   - KemSU Institute of Digital Technologies — Digital Data Processing Specialist (Aug–Nov 2025): data QA & RDT Line / MS Excel onboarding of 4 team members
   - Sole proprietor (OKVED 62.01) — selective client work (websites, bots, MVPs); earlier local initiative «Итерация Идей» (on hold)
 - Open-Source Products:
-  - Check Save (Чек Сейв): 100% offline calorie, protein and 7-day weight trend tracker (Android APK ~1 MB & Web PWA, MIT, v1.2.6, 1,210 foods, 515 with household units, zero INTERNET permission, 46 unit/audit + 14 Playwright E2E tests)
+  - Check Save (Чек Сейв): 100% offline calorie, protein and 7-day weight trend tracker with no servers, accounts, or ads (Android APK ~1 MB & Web PWA, MIT, v1.3.2; 1,234 foods and dishes: 933 exact + 301 dishes, 515 with household units — pieces, eggs С0/С1/С2, spoons, slices, packs — plus 24 Russian retail-chain items; protein 0.8–2.2 g/kg; zero INTERNET permission, allowBackup="false" with manual phone transfer; two-pass search, Mifflin–St Jeor × PAL, adult deficit protection, safe floor 1,200 kcal (F) / 1,500 kcal (M) and max 600 kcal below target; 7-day weight trend and weighted Theil-Sen pace/TDEE estimate from 14+ days; local Before/After photos; 69 unit/audit + 15 Playwright E2E tests)
     - Web: https://slavasayver.github.io/check-save/
     - GitHub: https://github.com/slavasayver/check-save
     - Itch.io: https://slavasayver.itch.io/check-save
