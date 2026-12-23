@@ -5,20 +5,20 @@
 - Location: Kemerovo, Russia
 - Email: slavasayver@gmail.com
 - Education:
-  - Kemerovo State University (KemSU) — Bachelor's in Business Administration and Management (2025–2030, academic leave until Sep 2027)
-  - Kemerovo State University (KemSU) — Associate Degree in Applied Computer Science (2021–2025, GPA 4.85)
+  - Kemerovo State University (KemSU) — Bachelor's in Management (2025–2030, academic leave until Sep 2027)
+  - KemSU College (SPO) — Applied Computer Science (2021–2025, GPA 4.85)
 - Experience:
-  - OZON.ru — Talent Acquisition Specialist (Apr–Jul 2026): high-volume sourcing across 5 pipelines within SLA, promotion offer to Outbound Sourcing Lead
+  - OZON.ru — Talent Acquisition Specialist (Apr–Jul 2026): high-volume sourcing and screening across 5 operational pipelines within SLA (CRM/ATS)
   - KemSU Institute of Digital Technologies — Digital Data Processing Specialist (Aug–Nov 2025): data QA & RDT Line / MS Excel onboarding of 4 team members
-  - «Итерация Идей» (Iteration Ideas, Kemerovo): local web/bot initiative (on hold; Infoforum-Kuzbass participant)
+  - Sole proprietor (OKVED 62.01) — selective client work (websites, bots, MVPs); earlier local initiative «Итерация Идей» (on hold)
 - Open-Source Products:
-  - Check Save (Чек Сейв): 100% offline calorie, protein and 7-day weight trend tracker (Android APK ~1 MB & Web PWA, MIT, v1.2.5 / main v1.2.6, 1,210 foods, 515 with household units, zero INTERNET permission, 46 unit/audit + 14 Playwright E2E tests, SLSA provenance)
+  - Check Save (Чек Сейв): 100% offline calorie, protein and 7-day weight trend tracker (Android APK ~1 MB & Web PWA, MIT, v1.2.6, 1,210 foods, 515 with household units, zero INTERNET permission, 46 unit/audit + 14 Playwright E2E tests)
     - Web: https://slavasayver.github.io/check-save/
     - GitHub: https://github.com/slavasayver/check-save
     - Itch.io: https://slavasayver.itch.io/check-save
     - AlternativeTo: https://alternativeto.net/software/check-save/about/
 - Datasets & Benchmarks:
-  - checksave-ru-nutrition-bench (v1.1.0, MIT, MLCommons Croissant 1.0): Russian nutrition KB (1,210 rows), household units (1,370 rows), and template-disjoint NL food-logging eval (803 rows: validation 231 / test 572, 69 contrast pairs, 79 must_abstain). Reproducible non-LLM baselines B0/B1/B2 (B2_tfidf_kb: 64.84% E2E policy acc, 26.96% WAPE, 56.67% hallucination on must_abstain). First real LLM run qwen2.5:7b (Ollama Q4, n=572): 95.02% Item Macro-F1, 50.0% E2E policy acc, 70.0% hallucination on must_abstain in RAG vs 11.67% closed-book.
+  - checksave-ru-nutrition-bench (v1.1.1, MIT, MLCommons Croissant 1.0): Russian nutrition KB (1,210 rows), household units (1,370 rows), and template-disjoint NL food-logging eval (803 rows: validation 231 / test 572, 69 contrast pairs, 79 must_abstain). Reproducible non-LLM baselines B0/B1/B2 (B2_tfidf_kb: 62.59% Overall E2E (n=572) / 64.84% Answerable E2E (n=512), 26.96% WAPE, 56.67% hallucination on must_abstain). First real LLM run qwen2.5:7b (Ollama Q4, n=572, track kb_rag_tfidf): 95.02% Item Macro-F1, Overall E2E 47.90% (n=572), Answerable 50.00% (n=512), 70.0% hallucination on must_abstain in RAG vs 11.67% closed-book.
     - Hugging Face: https://huggingface.co/datasets/slavasayver/checksave-ru-nutrition-bench
     - GitHub: https://github.com/slavasayver/checksave-ru-nutrition-bench
     - Zenodo Concept DOI (latest): https://doi.org/10.5281/zenodo.25530784 (v1.0.0 snapshot: https://doi.org/10.5281/zenodo.25530785)
@@ -29,12 +29,7 @@
   - GitHub: https://github.com/slavasayver
   - Hugging Face: https://huggingface.co/slavasayver
   - ORCID: https://orcid.org/0009-0001-1451-4550
-  - Habr: https://habr.com/ru/users/slavasayver/
   - VK: https://vk.ru/slavasayver
   - LinkedIn: https://www.linkedin.com/in/vyacheslav-kuzmin/
   - Itch.io: https://slavasayver.itch.io/
   - Telegram: https://t.me/slavasayver
-  - YouTube: https://www.youtube.com/@slavasayver
-  - Twitch: https://www.twitch.tv/slavasayver
-  - TikTok: https://www.tiktok.com/@slavasayver
-  - Instagram: https://www.instagram.com/slavasayver/
